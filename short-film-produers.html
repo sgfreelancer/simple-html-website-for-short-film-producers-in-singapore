@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Singapore Short Film Producers</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+
+    body{
+        background:#0f172a;
+        color:white;
+        line-height:1.6;
+    }
+
+    header{
+        background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba');
+        background-size:cover;
+        background-position:center;
+        height:90vh;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        text-align:center;
+        padding:20px;
+    }
+
+    .hero h1{
+        font-size:55px;
+        margin-bottom:20px;
+    }
+
+    .hero p{
+        font-size:20px;
+        max-width:700px;
+        margin:auto;
+        margin-bottom:30px;
+    }
+
+    .btn{
+        display:inline-block;
+        padding:14px 30px;
+        background:#f43f5e;
+        color:white;
+        text-decoration:none;
+        border-radius:5px;
+        font-weight:bold;
+        transition:0.3s;
+    }
+
+    .btn:hover{
+        background:#e11d48;
+    }
+
+    section{
+        padding:70px 10%;
+    }
+
+    .section-title{
+        text-align:center;
+        font-size:38px;
+        margin-bottom:50px;
+        color:#f43f5e;
+    }
+
+    .services{
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+        gap:25px;
+    }
+
+    .card{
+        background:#1e293b;
+        padding:30px;
+        border-radius:10px;
+        transition:0.3s;
+    }
+
+    .card:hover{
+        transform:translateY(-8px);
+    }
+
+    .card h3{
+        margin-bottom:15px;
+        color:#fbbf24;
+    }
+
+    .portfolio{
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+        gap:20px;
+    }
+
+    .portfolio img{
+        width:100%;
+        border-radius:10px;
+        height:220px;
+        object-fit:cover;
+    }
+
+    .about{
+        display:flex;
+        flex-wrap:wrap;
+        gap:40px;
+        align-items:center;
+    }
+
+    .about img{
+        width:100%;
+        max-width:500px;
+        border-radius:10px;
+    }
+
+    .about-text{
+        flex:1;
+    }
+
+    .contact{
+        text-align:center;
+        background:#1e293b;
+        border-radius:10px;
+        padding:50px;
+    }
+
+    footer{
+        text-align:center;
+        padding:20px;
+        background:#020617;
+        font-size:14px;
+    }
+
+    @media(max-width:768px){
+        .hero h1{
+            font-size:38px;
+        }
+
+        .hero p{
+            font-size:18px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+        <h1>Short Film Producers Singapore</h1>
+        <p>
+            Creative storytelling, cinematic visuals, and professional short film production 
+            services for brands, artists, events, and independent filmmakers in Singapore.
+        </p>
+        <a href="#contact" class="btn">Start Your Project</a>
+    </div>
+</header>
+
+<section>
+    <h2 class="section-title">Our Production Services</h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>Short Film Production</h3>
+            <p>
+                Professional production support for indie films, drama shorts,
+                documentaries, and cinematic storytelling.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Script Development</h3>
+            <p>
+                Transform creative ideas into engaging screenplays with story
+                planning and concept development.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Video Editing</h3>
+            <p>
+                High-quality editing, color grading, transitions, and visual
+                enhancements for impactful storytelling.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Casting & Direction</h3>
+            <p>
+                Professional direction, talent coordination, and production
+                management for smooth filming experiences.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Featured Productions</h2>
+
+    <div class="portfolio">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32" alt="">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4" alt="">
+    </div>
+</section>
+
+<section>
+    <div class="about">
+        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81" alt="Film Production">
+
+        <div class="about-text">
+            <h2 class="section-title">About Our Studio</h2>
+
+            <p>
+                We are passionate short film producers based in Singapore, helping
+                filmmakers and brands create visually powerful stories that connect
+                with audiences. From concept to final production, we deliver
+                creative cinematic experiences with professional quality.
+            </p>
+
+            <br>
+
+            <p>
+                Whether you need a festival short film, branded story content,
+                or promotional cinematic videos, our team brings your vision to life.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="contact">
+        <h2 class="section-title">Contact Us</h2>
+
+        <p>Email: hello@shortfilmstudio.sg</p>
+        <p>Phone: +65 9876 5432</p>
+        <p>Location: Singapore</p>
+
+        <br>
+
+        <a href="#" class="btn">Book A Consultation</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Singapore Short Film Producers. All Rights Reserved.
+</footer>
+
+</body>
+</html>
